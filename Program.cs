@@ -35,7 +35,7 @@
         int n = int.Parse(Console.ReadLine());
 
         // Result = 1 to avoid getting 0 in the response
-        int resultTaskOne = 1;
+        long resultTaskOne = 1;
 
         // n - fold multiplication of the number a
         for (int countIterations = 0; countIterations < n; ++countIterations) {
@@ -80,4 +80,5 @@
         }
         return count;
     }
+
 }
